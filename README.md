@@ -1,0 +1,1 @@
+# ticketguard-quality-platform
